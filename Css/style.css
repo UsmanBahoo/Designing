@@ -1,0 +1,163 @@
+/* Utility class for 90px horizontal padding */
+.px-90 {
+    padding-left: 90px;
+    padding-right: 90px;
+}
+nav ul{
+    margin:30px 0 0 0 ;
+    padding:0;
+    display: flex;
+    justify-content: flex-end;
+}
+nav ul li{
+    display:inline-block;
+    list-style: none;
+    padding:10px 20px 0 20px;
+}
+nav a{
+    text-decoration: none;
+}
+#navButton{
+    display:none;
+}
+@media screen and (max-width:600px){
+    nav ul {
+        display:none;
+        
+    }
+    nav ul li{
+        display: block;
+    }
+    #navButton{
+        display: block;
+    }
+}
+banner{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.heading span{
+    display: block;
+}
+.heading p{
+    max-width: 497px;
+}
+.Download{
+    margin:20px 0 0 0;
+    padding:20px 25px;
+    background:#FF6464; 
+    color: #ffff;
+}
+.pic img{
+    margin-top:20px;
+    border-radius:400%;
+    width:243px;
+    height:250px;
+}
+@media screen and (max-width:600px) {
+    banner{
+        display:flex;
+        flex-direction: column;
+    }
+
+}
+.title{
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin:50px 0 0 0;
+}
+.title a{
+    margin:16px 0 0 0;
+    text-decoration: none;
+}
+.border{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin:50px 0 0 0;
+}
+.patteren{
+    display: flex;
+    gap:10px;
+}
+.box-view{
+    max-width:418px;
+    border-radius:4px;
+    box-shadow: 0px 4px 10px 0px #BBE1FA40;
+    padding:10px 10px 30px 20px;
+}
+@media screen and (max-width:600px){
+    .border{
+        flex-direction: column;
+    }
+    .title{
+        flex-direction: column;
+    }
+}
+.dashbord h1{
+    margin:0;
+    padding:0;
+}
+.Designboards{
+    display: flex;
+}
+.design-title h2{
+    margin:0;
+    padding:10px 0 0 20px;
+}
+.Pattern-title p{
+    margin:0;
+    max-width:443px;
+    padding:5px 0 0 20px;
+}
+.Pattern-title{
+    margin:5px 0 0 0;
+}
+.Pattern-title em{
+    font-style: normal;
+    padding:0 0 0 20px;
+}
+.Pattern-title span{
+    margin:0 0 0 20px;
+}
+.design-pic img{
+    max-width:200px;
+}
+@media screen and (max-width:600px){
+    .dashbord{
+        flex-direction: column;
+    }
+    .Designboards{
+        flex-direction: column;
+    }
+}
+.icon{
+    margin:50px 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    font-size: xx-large;
+}
+.icon a{
+    color: black;
+}
+.para p{
+    margin:10px 0 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media screen and (max-widt:600px){
+    .icon{
+        flex-direction: column;
+    }
+    .icon a{
+        flex-direction: column;
+    }
+    .para p{
+        flex-direction: column;
+    }
+}

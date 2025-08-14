@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Designing</title>
+   <link rel="icon" type="image/png" href="./image/design-modified.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+</head>
+<body>
+    <section>
+        <nav>
+            <button id="navButton">
+                    <i class="fas fa-bars" id="icon-bars" style="display:inline;"></i>
+                    <span id="icon-x" style="display:none;">X</span>
+            </button>
+            <ul id="navbar">
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">USMAN</a></li>
+                <li><a href="">SAWIRA</a></li>
+            </ul>
+           </nav>
+    </section>
+   <section>
+    <banner>
+        <div class="heading">
+            <h1>
+                Hi, I am John,
+            <span>Creative Technologist</span>
+            </h1>
+            <p>
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.
+            </p>
+            <button class="Download">Download Resume</button>
+        </div>
+        <div class="pic">
+            <img src="image/portfolio.png" alt="">
+        </div>
+    </banner>
+    <box>
+        <div class="title">
+            <p>Recent posts</p>
+            <a href="">view all</a>
+        </div>
+        <div class="border">
+            <div class="box-view">
+                <h1>Making a design system from scratch</h1>
+                <div class="patteren">
+                    <p>12 Feb 2020</p>
+                    <p>!</p>
+                    <p>Design, Pattern</p>
+                </div>
+                <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+            </div>
+            <div class="box-view">
+                <h1>Creating pixel perfect icons in Figma</h1>
+                <div class="patteren">
+                    <p>12 Feb 2020</p>
+                    <p>!</p>
+                    <p>Design, Pattern</p>
+                </div>
+                <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+            </div>
+        </div>
+    </box>
+   </section>
+   <section>
+    <div class="container px-90">
+        <div class="dashbord">
+            <h1>Featured works</h1>
+            <div class="Designboards">
+                <div class="design-pic">
+                    <img src="./image/dashbord.png" alt="">
+                </div>
+                <div class="design-title">
+                    <h2>Designing Dashboards</h2>
+                    <div class="Pattern-title">
+                        <span>2020</span>
+                        <em>Dashboard</em>
+                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dashbord">
+            <div class="Designboards">
+                <div class="design-pic">
+                    <img src="./image/design.png" alt="">
+                </div>
+                <div class="design-title">
+                    <h2>Designing Dashboards</h2>
+                    <div class="Pattern-title">
+                        <span>2020</span>
+                        <em>Dashboard</em>
+                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="dashbord">
+            <div class="Designboards">
+                <div class="design-pic">
+                    <img src="./image/malayam.png" alt="">
+                </div>
+                <div class="design-title">
+                    <h2>Designing Dashboards</h2>
+                    <div class="Pattern-title">
+                        <span>2020</span>
+                        <em>Dashboard</em>
+                        <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+   </section>
+   <section>
+        <div class="icon">
+            <a href=""><i class="fa-brands fa-square-facebook"></i></a>
+            <a href=""><i class="fa-brands fa-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-twitter"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <div class="para">
+            <p>Copyright ©2020 All rights reserved </p>
+        </div>
+   </section>
+    <script>
+        const navButton = document.getElementById('navButton');
+        const navbar = document.getElementById('navbar');
+        const iconBars = document.getElementById('icon-bars');
+        const iconX = document.getElementById('icon-x');
+        let menuOpen = false;
+        navButton.addEventListener('click', () => {
+            menuOpen = !menuOpen;
+            if(menuOpen) {
+                navbar.style.display = 'block';
+                iconBars.style.display = 'none';
+                iconX.style.display = 'inline';
+            } else {
+                navbar.style.display = 'none';
+                iconBars.style.display = 'inline';
+                iconX.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
